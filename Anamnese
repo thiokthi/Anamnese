@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ficha de Anamnese - Estúdio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #222;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin: 15px 0 5px;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    textarea {
+      resize: vertical;
+      min-height: 60px;
+    }
+    .consent {
+      margin-top: 20px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 15px;
+      width: 100%;
+      border: none;
+      background: #222;
+      color: #fff;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #444;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Ficha de Anamnese</h1>
+    <form action="https://formsubmit.co/SEU-EMAIL-AQUI" method="POST">
+
+      <h2>Dados Pessoais</h2>
+      <label>Nome completo</label>
+      <input type="text" name="nome" required>
+
+      <label>CPF</label>
+      <input type="text" name="cpf">
+
+      <label>E-mail</label>
+      <input type="email" name="email" required>
+
+      <label>Data de nascimento</label>
+      <input type="date" name="nascimento">
+
+      <h2>Procedimento</h2>
+      <label>Qual procedimento deseja realizar?</label>
+      <select name="procedimento">
+        <option value="Tatuagem">Tatuagem</option>
+        <option value="Piercing">Piercing</option>
+        <option value="Outro">Outro</option>
+      </select>
+
+      <label>Parte do corpo</label>
+      <input type="text" name="local">
+
+      <label>Referência / descrição</label>
+      <textarea name="descricao"></textarea>
+
+      <h2>Saúde</h2>
+      <label>Possui alergias?</label>
+      <input type="text" name="alergias">
+
+      <label>Problemas de pele ou cicatrização?</label>
+      <input type="text" name="pele">
+
+      <label>Cirurgias nos últimos 12 meses?</label>
+      <input type="text" name="cirurgias">
+
+      <label>Condições crônicas (diabetes, coração, etc.)?</label>
+      <input type="text" name="cronicas">
+
+      <label>Medicamentos em uso</label>
+      <input type="text" name="medicamentos">
+
+      <label>Histórico de doenças infectocontagiosas</label>
+      <input type="text" name="doencas">
+
+      <label>Gestante ou amamentando?</label>
+      <select name="gestante">
+        <option value="Nao">Não</option>
+        <option value="Sim">Sim</option>
+      </select>
+
+      <label>Já fez tatuagem ou piercing antes? Teve complicações?</label>
+      <textarea name="historico"></textarea>
+
+      <label>Sintomas atuais (febre, gripe, feridas, etc.)?</label>
+      <textarea name="sintomas"></textarea>
+
+      <div class="consent">
+        <input type="checkbox" name="consentimento" required>
+        Declaro que as informações fornecidas são verdadeiras e autorizo o procedimento.
+      </div>
+
+      <button type="submit">Enviar Ficha</button>
+    </form>
+  </div>
+</body>
+</html>
